@@ -52,7 +52,7 @@ Install the required dependencies:
 
 ## Dashboard Screenshots
 
-![Dashboead Image](image.png)
+![Dashboead Image](./Screenshots/dashboard.png)
 
 ## Key Findings 
 
